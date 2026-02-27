@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthLife - Premium Health Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Health<span>Life</span></a>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#articles">Articles</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="moon-icon">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content fade-in">
+            <h1>Start Your Healthy Life <br><span class="highlight">Today</span></h1>
+            <p>The perfect blend of modern medical research and natural remedies. Read our articles to keep your body
+                and mind healthy.</p>
+            <div class="hero-buttons">
+                <a href="#articles" class="btn btn-primary">Read Articles</a>
+                <a href="#newsletter" class="btn btn-secondary">Subscribe</a>
+            </div>
+        </div>
+        <div class="hero-image fade-in-right">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2053&auto=format&fit=crop"
+                    alt="Healthy Food">
+                <div class="floating-badge badge-1">🥗 Balanced Diet</div>
+                <div class="floating-badge badge-2">🧘‍♀️ Mental Peace</div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="articles" class="featured-articles section-padding">
+            <div class="section-header fade-up">
+                <h2>Latest <span class="highlight">Articles</span></h2>
+                <p>Discover our newest health and wellness writes</p>
+            </div>
+
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <article class="article-card fade-up delay-1">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop"
+                            alt="Exercise">
+                        <span class="category">Fitness</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="meta">
+                            <span>📅 Feb 25, 2026</span>
+                            <span>⏱️ 5 min read</span>
+                        </div>
+                        <h3><a href="#">Physical and Mental Benefits of Exercise That Can Change Your Life</a></h3>
+                        <p>Just 30 minutes of daily exercise not only strengthens your body but also has amazing effects
+                            on your mental health.</p>
+                        <a href="#" class="read-more">Read More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card fade-up delay-2">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1498837167922-41c46b66c078?q=80&w=2070&auto=format&fit=crop"
+                            alt="Healthy Diet">
+                        <span class="category">Diet</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="meta">
+                            <span>📅 Feb 24, 2026</span>
+                            <span>⏱️ 4 min read</span>
+                        </div>
+                        <h3><a href="#">Balanced Diet: What, Why and How? A Complete Guide</a></h3>
+                        <p>Choosing a balanced diet is essential to stay healthy. Know what is absolutely necessary in
+                            your daily food.</p>
+                        <a href="#" class="read-more">Read More <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card fade-up delay-3">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2120&auto=format&fit=crop"
+                            alt="Mental Health">
+                        <span class="category">Mental Health</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="meta">
+                            <span>📅 Feb 22, 2026</span>
+                            <span>⏱️ 6 min read</span>
+                        </div>
+                        <h3><a href="#">Easy and Effective Ways to Relieve Stress</a></h3>
+                        <p>In today's fast-paced life, stress has become a common problem. We will tell you how it can
+                            be reduced.</p>
+                        <a href="#" class="read-more">Read More <span>&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="center-btn mt-4 fade-up">
+                <a href="#" class="btn btn-outline">View All Articles</a>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section id="newsletter" class="newsletter section-padding">
+            <div class="newsletter-box fade-in">
+                <div class="newsletter-content">
+                    <h2>Subscribe to our <span class="highlight">Newsletter</span></h2>
+                    <p>Get the best health advice and new articles straight to your inbox.</p>
+                    <form class="subscribe-form" id="subscribe-form">
+                        <input type="email" placeholder="Enter your email address..." required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <p class="form-message" id="form-message"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">Health<span>Life</span></a>
+                <p>Our step towards a healthy society. We are committed to providing authentic and reliable information.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">Fb</a>
+                    <a href="#" aria-label="Twitter">Tw</a>
+                    <a href="#" aria-label="Instagram">Ig</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HealthLife Blog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
